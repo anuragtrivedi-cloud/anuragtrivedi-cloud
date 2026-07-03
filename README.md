@@ -5,7 +5,7 @@
 <div align="center">
 <img src="./anurag (10).ico" alt="Anurag" width="200px"/></div>
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=URAYUSHJAIN&label=Profile%20views&color=0e75b6&style=flat" alt="URAYUSHJAIN" />
+  <img src="https://komarev.com/ghpvc/?username=anurag&label=Profile%20views&color=0e75b6&style=flat" alt="ANURAG" />
 </p>
 
 
