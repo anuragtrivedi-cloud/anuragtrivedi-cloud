@@ -3,7 +3,7 @@
 <h3 align="center">Full-Stack Developer • CSE’27</h3>
 <h4 align="center">Passionate about Web Development, Problem Solving, and Building Innovative Solutions 🚀</h4>
 <div align="center">
-<img src="./anurag(10).ico" alt="Anurag" width="200px"/></div>
+<img src="./anurag (10).ico" alt="Anurag" width="200px"/></div>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=URAYUSHJAIN&label=Profile%20views&color=0e75b6&style=flat" alt="URAYUSHJAIN" />
 </p>
