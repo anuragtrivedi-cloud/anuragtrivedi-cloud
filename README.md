@@ -16,7 +16,7 @@
 - - 👨‍💻 All of my projects are available at [My Portfolio](http://localhost:5173/)
 - 💬 Ask me about **Web Development, React, Node.js, JavaScript, Problem Solving**
 - 📫 How to reach me: **anuragtrivedi559@gmail.com**
-- 📄 Know about my experiences: **[My Resume](file:///C:/Users/anura/Downloads/Resume_Template_by_Anurag.pdf)**
+- 📄 Know about my experiences: **[My Resume](Resume_Template_by_Anurag.pdf)**
 - ⚡ Fun fact: *I overthink everything… and that somehow turned into 5 tech patents.!*
 
 ---
