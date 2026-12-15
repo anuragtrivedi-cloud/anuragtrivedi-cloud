@@ -16,7 +16,7 @@
 - - 👨‍💻 All of my projects are available at [My Portfolio](https://portfilio-jade-three.vercel.app/)
 - 💬 Ask me about **Web Development, React, Node.js, JavaScript, Problem Solving**
 - 📫 How to reach me: **anuragtrivedi559@gmail.com**
-- 📄 Know about my experiences: **[My Resume](Resume_Template_by_Anurag.pdf)**
+- 📄 Know about my experiences: **[My Resume](resume.pdf)**
 - ⚡ Fun fact: *I overthink everything… and that somehow turned into 5 tech patents.!*
 
 ---
